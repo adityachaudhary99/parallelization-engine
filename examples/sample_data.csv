@@ -1,0 +1,11 @@
+id,name,email,score,category
+1,Alice Johnson,alice@example.com,85.5,engineering
+2,Bob Smith,bob@example.com,92.3,marketing
+3,Carol Davis,carol@example.com,78.1,engineering
+4,David Wilson,david@example.com,95.0,sales
+5,Eve Brown,eve@example.com,88.7,engineering
+6,Frank Miller,frank@example.com,71.2,marketing
+7,Grace Lee,grace@example.com,93.4,sales
+8,Henry Chen,henry@example.com,82.6,engineering
+9,Ivy Taylor,ivy@example.com,76.9,marketing
+10,Jack White,jack@example.com,90.1,sales
